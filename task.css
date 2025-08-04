@@ -1,0 +1,257 @@
+.main{
+    width: 100%;
+    height: 700px;
+    
+
+}
+.nav{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(19, 1, 1);
+    display: flex;
+    border-radius: 10px;
+    
+}
+.left{
+    width: 34%;
+    height: 700px;
+     background-color: rgb(238, 232, 232) 
+   
+    
+}
+.middle{
+    
+    width: 34%;
+    height: 700px;
+    background-color: rgb(234, 230, 240);
+
+}
+.right{
+     width: 34%;
+    height: 700px;
+    background-color: rgb(218, 210, 218);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.box21{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    border-radius: 7px;
+}
+.box{
+    width: 190px;
+    height: 190px;
+    text-align: center;
+
+    
+
+}
+.top{
+    width: 100%;
+    height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around
+    
+}
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 300px;
+    
+}
+.pic{
+    width: 190px;
+    height: 190px;
+    border-radius: 10px;
+    cursor: pointer;
+            &:hover{
+        transition: 0.2s;
+        transform: scale(1.1)
+    }
+
+}
+.bos{
+    /* width: 100%; */
+}
+.right{
+    width: 33%;
+    height: 700px;
+    /* background-color: rgb(54, 4, 4); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.pic2{
+     width: 100%;
+    height: 573px; 
+    
+    
+
+}
+.t1{
+    color: rgb(13, 18, 23);
+    font-size: medium;
+    font-style: italic;
+    font-family: fantasy;
+    text-align: center;
+    
+    }
+  .search-box {
+  position: relative;
+  width: 200px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 30px 8px 10px;
+  box-sizing: border-box;
+}
+
+.search-box i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+}  
+.boxpuma{
+    width: 100px;
+    height: 60px;
+    background-color: cornsilk;
+    display: flex;
+    align-items: center;
+}
+.pic3{
+
+    width: 100px;
+    height: 60px;
+
+}
+.leftfont{
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    &:hover{
+        transition: 0.1s;
+        transform: scale(1.1);
+    }
+}
+.nav1{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.nav2{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    right: -140px;
+    gap: 50px;
+    
+    
+
+    
+    
+    
+
+}
+.rightfont{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+    font-size: 14px
+    
+}
+.material-symbols-outlined{
+    color: white;
+}
+.b1{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5px;
+    cursor: pointer;
+            &:hover{
+            
+                
+        transition: 0.2s;
+        transform: scale(1.1)
+    }
+    
+}
+.b2{
+    display: flex;
+    justify-content: flex-end;
+    cursor: pointer;
+            &:hover{
+        transition: 0.2s;
+        transform: scale(1.1)
+    }
+}
+.banner {
+  background: linear-gradient(to right, #141410, #13030b);
+  color: white;
+  overflow: hidden;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-radius: 3px;
+  
+}
+
+.scroll-text {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: scroll-left 12s linear infinite;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+
+.puma {
+    font-size: 16px;
+
+    
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  position: relative;
+  color: #fff;
+  background: linear-gradient(90deg, #fff, #100101, #fff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 2s linear infinite;
+}
+
+@keyframes shine {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+  
+}
+.old-price{
+    text-decoration: line-through;
+    color: gray;
+}
+
